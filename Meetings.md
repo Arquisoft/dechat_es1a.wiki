@@ -16,6 +16,7 @@ All the students in the group es1a
 * We will be using WebStorm as IDE for javascript development.
 
 * This week we will be finishing documentation and learning with all the resources we have in the other wiki entry.
+[Resources](https://github.com/Arquisoft/dechat_es1a/wiki/Resources).
 
 Assistants:
 All the students in the group es1a.
