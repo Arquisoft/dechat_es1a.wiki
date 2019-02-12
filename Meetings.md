@@ -7,7 +7,7 @@
 Assistants:
 All the students in the group es1a
 
-#2019_02_12
+# 2019_02_12
 
 * We talked about the fourth section of the documentation and agreed on using the technologies mentioned there.
 
