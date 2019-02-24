@@ -7,4 +7,7 @@ List of interesting and useful resources for the development of the solid-chat.
 * Installing AsciiDoctor dependencies for generating html:  
   * Dependencies: `npm i -g asciidoctor.js asciidoctor-cli`  
   * Generating html: `npm run doc`
-
+* [Style examples](https://bootsnipp.com/snippets/nNg98).
+* Dockerizing angular apps: 
+  * [Example 1](https://github.com/avatsaev/angular4-docker-example)
+  * [Example 2](https://mherman.org/blog/dockerizing-an-angular-app/)
